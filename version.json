@@ -1,0 +1,7 @@
+{
+    "version":  "1.0.0",
+    "downloadUrl":  "https://github.com/atomxe/mvs-guncelleme/releases/download/v1.0.0/MVS_v1.0.0.zip",
+    "sha256":  "bdcd27dc5ae30a64a47813b61879d5de37c6ff0f1a6daaee0e14cfbcf4ac8599",
+    "notes":  "MVS Hasta Kayit ve Takip v1.0.0 - online guncelleme altyapisi eklendi. Arayuz ve hasta verileri ayni kalir.",
+    "mandatory":  false
+}
